@@ -4,11 +4,11 @@ Si has empezado a rellenar el formulario y quieres empezar de nuevo por varios e
 
 1. Pulsa el botón **Limpiar formulario**, abajo a la izquierda del formulario con el recuadro rojo.
 1. Luego te aparecerá una ventana que te pregunta si quieres borrar los datos.
-1. En esa ventana, tendrás que eligir una opción entre:
+1. En esa ventana, tendrás que elegir una opción entre:
+- &nbsp;
 
-**\- Borrar datos:** deja vacío todos los campos del formulario.
-
-**\- Cancelar:** la ventana que aparece se cierra y tus datos se quedan como estaban.
+  - **Borrar datos:** deja vacíos todos los campos del formulario.
+  - **Cancelar:** la ventana que aparece se cierra y tus datos se quedan como estaban.
 
 &nbsp;
 

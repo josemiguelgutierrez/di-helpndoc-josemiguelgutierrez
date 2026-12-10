@@ -13,7 +13,7 @@ Y en versiones próximas podrás:
 
 &nbsp;
 
-Ahora mismo, solo puedes ver qué opciones tendrán los menús, los atajos de teclado y el menú del clic derecho. Más adelante en Menús y atajos de teclado se explican más sobre ellos.
+Ahora mismo, solo puedes ver qué opciones tendrán los menús, los atajos de teclado y el menú del clic derecho. En el tema Menús y atajos de teclado se explica más sobre ellos.
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Crear fácilmente documentos HTML de ayuda](<https://www.helpndoc.com/es/descubrir-funciones/>)_

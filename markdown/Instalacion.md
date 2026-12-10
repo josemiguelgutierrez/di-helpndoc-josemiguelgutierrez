@@ -16,7 +16,7 @@
 
 &nbsp;
 
-Si te sale un error al pulsar ▶, ábre la aplicación desde la pestaña Maven de la derecha, luego selecciona **Plugins,** luego **javafx** y ejecuta con clics&nbsp; **javafx:run**.
+Si te sale un error al pulsar ▶, abre la aplicación desde la pestaña Maven de la derecha, luego selecciona **Plugins,** luego **javafx** y haz **doble clic** en **javafx:run.**
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [De Word a ePub o Kindle eBook: una guía completa](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_

@@ -1,8 +1,8 @@
 # Menús y atajos de teclado
 
-**Menús**
-
 En este tema puedes ver qué opciones tiene cada menú, los atajos de teclado y el menú que aparece al hacer clic derecho.
+
+**Menús**
 
 Las opciones de la barra del menú son:
 

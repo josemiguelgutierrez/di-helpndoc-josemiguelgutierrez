@@ -2,15 +2,12 @@
 
 Cuando abres GymFit Manager verás una ventana dividida en varias zonas:
 
-* **La zona de Arriba:** es la barra de menús con **Archivo, Editar, Socios, Ver y Ayuda** y, debajo, la barra de herramientas con los botones más usados como&nbsp; **Nuevo socio, Guardar, Buscar y Dar de baja.** Si pasas el ratón por encima de un botón, aparece un mensaje que explica para qué sirve.
+* **La zona de arriba:** es la barra de menús con **Archivo, Editar, Socios, Ver y Ayuda** y, debajo, la barra de herramientas con los botones más usados como&nbsp; **Nuevo socio, Guardar, Buscar y Dar de baja.** Si pasas el ratón por encima de un botón, aparece un mensaje que explica para qué sirve.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - El de **Nuevo socio** sirve para dar de alta a un nuevo socio.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - El de **Guardar** para guardar los cambios.
-
-&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; - El de **Buscar** para buscar un socio en la tabla.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Y el de **Dar de baja** para dar de baja al socio que tengas seleccionado en la tabla.&nbsp;
+  * El de **Nuevo socio** servirá para dar de alta a un nuevo socio.
+  * El de **Guardar** para guardar los cambios.
+  * El de **Buscar** para buscar un socio en la tabla.
+  * Y el de **Dar de baja** para dar de baja al socio que tengas seleccionado en la tabla.&nbsp;
 
 * **La zona de la izquierda:**&nbsp; es el formulario de Alta de socio, donde se escriben los datos del socio nuevo.
 * **La zona de la derecha:** es la tabla de los socios registrados, donde aparecen los socios que has dado de alta.

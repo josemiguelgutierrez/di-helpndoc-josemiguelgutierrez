@@ -4,7 +4,7 @@
 
 - [Introducción](<Introduccion.md>)
 - [Requisitos e instalación](<Instalacion.md>)
-- [Primeros pasos](<PrimerosPasos.md>)
+- [Primeros pasos](<Primerospasos.md>)
 - [Uso de la aplicación](<Uso.md>)
   - [Dar de alta un socio](<DarDeAlta.md>)
   - [Limpiar el formulario](<LimpiarFormulario.md>)
