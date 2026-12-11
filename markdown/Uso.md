@@ -2,10 +2,8 @@
 
 Con GymFit Manager puedes hacer varias tareas como:
 
-* **Dar de alta un socio:** Donde puedes registrar a un socio nuevo con sus datos.
-* **Limpiar el formulario:** Te permite borrar los datos del formulario para empezar de nuevo.
-
-&nbsp;
+* [**Dar de alta un socio**](<DarDeAlta.md>)**:** Donde puedes registrar a un socio nuevo con sus datos.
+* [**Limpiar el formulario**](<LimpiarFormulario.md>)**:** Te permite borrar los datos del formulario para empezar de nuevo.
 
 Y en versiones próximas podrás:
 
@@ -13,7 +11,7 @@ Y en versiones próximas podrás:
 
 &nbsp;
 
-Ahora mismo, solo puedes ver qué opciones tendrán los menús, los atajos de teclado y el menú del clic derecho. En el tema Menús y atajos de teclado se explica más sobre ellos.
+Ahora mismo, solo puedes ver qué opciones tendrán los menús, los atajos de teclado y el menú del clic derecho. En el tema [Menús y atajos de teclado](<Menusyatajosdeteclado.md>) se explica más sobre ellos.
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Crear fácilmente documentos HTML de ayuda](<https://www.helpndoc.com/es/descubrir-funciones/>)_

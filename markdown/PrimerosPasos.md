@@ -2,6 +2,8 @@
 
 Cuando abres GymFit Manager verás una ventana dividida en varias zonas:
 
+![Pantalla principal de GymFit Manager](<lib/principal.png>)
+
 * **La zona de arriba:** es la barra de menús con **Archivo, Editar, Socios, Ver y Ayuda** y, debajo, la barra de herramientas con los botones más usados como&nbsp; **Nuevo socio, Guardar, Buscar y Dar de baja.** Si pasas el ratón por encima de un botón, aparece un mensaje que explica para qué sirve.
 
   * El de **Nuevo socio** servirá para dar de alta a un nuevo socio.

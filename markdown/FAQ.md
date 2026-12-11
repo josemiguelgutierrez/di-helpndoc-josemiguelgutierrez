@@ -2,13 +2,15 @@
 
 **¿Qué pasa si me dejo un dato sin rellenar?**
 
-Cuando pulsas "Dar de alta" aparece un aviso que te dice qué dato falta y cómo rellenarlo. Tienes que pulsar **Corregir**, completar el campo y volver a pulsar "Dar de alta", para solucionar el error y que se registre el socio correctamente.
+Cuando pulsas "Dar de alta" aparece un aviso que te dice qué dato falta y cómo rellenarlo. Tienes que pulsar **Corregir**, completar el campo y volver a pulsar "Dar de alta", para solucionar el error y que se registre el socio correctamente. Tienes más información en [Dar de alta un socio](<DarDeAlta.md>).
+
+![Aviso de que falta la fecha de nacimiento](<lib/error\_fecha.png>)
 
 &nbsp;
 
 **¿Puedo recuperar los datos después de limpiar el formulario?**
 
-No, si pulsas "Borrar datos", los datos se pierden. Por eso la aplicación te pregunta antes, y si pulsas Enter sin querer se elige "Cancelar".
+No, si pulsas "Borrar datos", los datos se pierden. Por eso la aplicación te pregunta antes, y si pulsas Enter sin querer se elige "Cancelar". Tienes más información en [Limpiar el formulario](<LimpiarFormulario.md>).
 
 &nbsp;
 

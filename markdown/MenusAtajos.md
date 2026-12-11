@@ -30,6 +30,8 @@ Si se te olvida un atajo, abre el menú y al lado de cada opción aparece escrit
 
 **Menú del clic derecho**
 
+![Menú del clic derecho en la tabla de socios](<lib/menu\_contextual.png>)
+
 Si haces clic derecho sobre la tabla de socios, aparece un menú con estas opciones: Editar socio, Duplicar, Renovar cuota, Congelar cuota, Ver historial y Dar de baja. "Dar de baja" está separada del resto para que no la pulses sin querer.
 
 &nbsp;
