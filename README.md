@@ -40,4 +40,4 @@ GymFit Manager es una aplicación de escritorio hecha en JavaFX para dar de alta
 
 ## Uso de IA
 
-He usado IA Claude para resolver dudas sobre cómo usar HelpNDoc, Git y GitHub Pages, y como guía para algunos pasos.
+He usado Claude para resolver dudas sobre cómo usar HelpNDoc, Git y GitHub Pages, y como guía para algunos pasos.
