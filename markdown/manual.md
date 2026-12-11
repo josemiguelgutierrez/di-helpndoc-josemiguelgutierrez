@@ -4,10 +4,10 @@
 
 - [Introducción](<Introduccion.md>)
 - [Requisitos e instalación](<Instalacion.md>)
-- [Primeros pasos](<Primerospasos.md>)
+- [Primeros pasos](<PrimerosPasos.md>)
 - [Uso de la aplicación](<Uso.md>)
   - [Dar de alta un socio](<DarDeAlta.md>)
   - [Limpiar el formulario](<LimpiarFormulario.md>)
-  - [Menús y atajos de teclado](<Menusyatajosdeteclado.md>)
+  - [Menús y atajos de teclado](<MenusAtajos.md>)
 - [Preguntas frecuentes](<FAQ.md>)
 - [Acerca de](<AcercaDe.md>)
